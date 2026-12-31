@@ -32,10 +32,9 @@
 
 ### 🌟 Featured Projects
 
-> Coming soon — stay tuned for my upcoming open-source AI efficiency tools!
-
 | Project | Description | Status |
 | :--- | :--- | :--- |
+| [git-ai-commit](https://github.com/SkyWang-Master/git-ai-commit) | Zero-dependency AI CLI turning `git diff` into Conventional Commits & PR summaries (with `--offline` & `-i` interactive mode) | 🚀 v0.2.0 |
 | [git-practice](https://github.com/SkyWang-Master/git-practice) | Git workflow, PR collaboration & GitHub Actions playground | ✅ Active |
 
 ---
